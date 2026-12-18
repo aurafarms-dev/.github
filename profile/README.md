@@ -1,9 +1,9 @@
 <div align="center">
   <a href="https://aurafar.ms">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aurafarms-dev/.github/main/profile/banner-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aurafarms-dev/.github/main/profile/banner-light.svg" />
-      <img alt="Aura Farms" src="https://raw.githubusercontent.com/aurafarms-dev/.github/main/profile/banner-dark.svg" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aurafarms-dev/.github/main/profile/banner-dark.svg?v=2" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/aurafarms-dev/.github/main/profile/banner-light.svg?v=2" />
+      <img alt="Aura Farms" src="https://raw.githubusercontent.com/aurafarms-dev/.github/main/profile/banner-dark.svg?v=2" width="100%" />
     </picture>
   </a>
 
